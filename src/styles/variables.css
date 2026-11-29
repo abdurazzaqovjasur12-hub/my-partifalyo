@@ -1,0 +1,31 @@
+/* Design tokens shared by every component */
+:root {
+  /* Backgrounds */
+  --bg: #03050d;
+  --bg-deep: #08090d;
+
+  /* Text */
+  --text: #ffffff;
+  --text-muted: #a9b3cc;
+
+  /* Blues */
+  --blue: #2f6bff; /* deeper end of the accent gradients */
+  --accent: #6685ff;
+  --accent-rgb: 102, 133, 255;
+
+  /* Glass */
+  --glass: rgba(255, 255, 255, 0.035);
+  --glass-border: rgba(var(--accent-rgb), 0.18);
+
+  /* Misc */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --radius: 14px;
+  --header-h: 80px;
+  --font: "Poppins", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+@media (max-width: 768px) {
+  :root {
+    --header-h: 68px;
+  }
+}
